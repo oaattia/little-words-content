@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<g stroke="#3D2C2E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"><path d="M-26 0 Q-14 -72 0 -120 Q14 -72 26 0 Z" transform="translate(256 222) rotate(-55)" fill="#5DBB4E"/><path d="M-26 0 Q-14 -90 0 -150 Q14 -90 26 0 Z" transform="translate(256 222) rotate(-28)" fill="#5DBB4E"/><path d="M-26 0 Q-14 -99 0 -165 Q14 -99 26 0 Z" transform="translate(256 222) rotate(0)" fill="#5DBB4E"/><path d="M-26 0 Q-14 -90 0 -150 Q14 -90 26 0 Z" transform="translate(256 222) rotate(28)" fill="#5DBB4E"/><path d="M-26 0 Q-14 -72 0 -120 Q14 -72 26 0 Z" transform="translate(256 222) rotate(55)" fill="#5DBB4E"/>
+<defs><clipPath id="pine"><ellipse cx="256" cy="345" rx="112" ry="140"/></clipPath></defs>
+<ellipse cx="256" cy="345" rx="112" ry="140" fill="#FFC93C"/>
+<path d="M-120 190 l220 300 M92 190 l-220 300 M-75 190 l220 300 M137 190 l-220 300 M-30 190 l220 300 M182 190 l-220 300 M15 190 l220 300 M227 190 l-220 300 M60 190 l220 300 M272 190 l-220 300 M105 190 l220 300 M317 190 l-220 300 M150 190 l220 300 M362 190 l-220 300 M195 190 l220 300 M407 190 l-220 300 M240 190 l220 300 M452 190 l-220 300 M285 190 l220 300 M497 190 l-220 300 M330 190 l220 300 M542 190 l-220 300 M375 190 l220 300 M587 190 l-220 300 M420 190 l220 300 M632 190 l-220 300" clip-path="url(#pine)" fill="none" stroke="#D99A1E" stroke-width="7"/>
+<ellipse cx="256" cy="345" rx="112" ry="140" fill="none"/>
+<ellipse cx="200" cy="300" rx="16" ry="50" transform="rotate(15 200 300)" fill="#fff" opacity="0.55" stroke="none"/>
+</g>
+</svg>

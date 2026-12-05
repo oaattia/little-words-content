@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<g stroke="#3D2C2E" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+<defs><clipPath id="cone"><path d="M170 290 L342 290 L256 470 Z"/></clipPath></defs>
+<path d="M170 290 L342 290 L256 470 Z" fill="#E8B06A"/>
+<path d="M80 290 l90 170 M192 290 l-90 170 M110 290 l90 170 M222 290 l-90 170 M140 290 l90 170 M252 290 l-90 170 M170 290 l90 170 M282 290 l-90 170 M200 290 l90 170 M312 290 l-90 170 M230 290 l90 170 M342 290 l-90 170 M260 290 l90 170 M372 290 l-90 170 M290 290 l90 170 M402 290 l-90 170 M320 290 l90 170 M432 290 l-90 170" clip-path="url(#cone)" fill="none" stroke="#C4843E" stroke-width="7"/>
+<path d="M170 290 L342 290 L256 470 Z" fill="none"/>
+<circle cx="210" cy="260" r="58" fill="#3D2C2E" stroke="#3D2C2E" stroke-width="20"/><circle cx="302" cy="260" r="58" fill="#3D2C2E" stroke="#3D2C2E" stroke-width="20"/><circle cx="256" cy="200" r="72" fill="#3D2C2E" stroke="#3D2C2E" stroke-width="20"/><circle cx="210" cy="260" r="58" fill="#FFB3C7" stroke="none"/><circle cx="302" cy="260" r="58" fill="#FFB3C7" stroke="none"/><circle cx="256" cy="200" r="72" fill="#FFB3C7" stroke="none"/>
+<path d="M200 300 C210 330 230 330 235 300 M285 300 C290 320 305 322 310 300" fill="#FFB3C7" stroke-width="8"/>
+<circle cx="256" cy="120" r="24" fill="#E63946"/><path d="M256 96 C262 76 272 66 288 60" fill="none" stroke="#3D2C2E" stroke-width="28"/><path d="M256 96 C262 76 272 66 288 60" fill="none" stroke="#9A6A43" stroke-width="8"/>
+<rect x="220" y="210" width="22" height="8" rx="4" transform="rotate(20 220 210)" fill="#7BCB5A" stroke="none"/><rect x="280" y="180" width="22" height="8" rx="4" transform="rotate(-30 280 180)" fill="#5CB8F0" stroke="none"/><rect x="300" y="245" width="22" height="8" rx="4" transform="rotate(60 300 245)" fill="#FFD43B" stroke="none"/><rect x="215" y="270" width="22" height="8" rx="4" transform="rotate(10 215 270)" fill="#FFD43B" stroke="none"/>
+<ellipse cx="220" cy="180" rx="12" ry="24" transform="rotate(30 220 180)" fill="#fff" opacity="0.55" stroke="none"/>
+</g>
+</svg>

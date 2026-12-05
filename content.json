@@ -1,7 +1,7 @@
 {
   "$schema": "./content.schema.json",
   "schemaVersion": 1,
-  "contentVersion": "2026-12-06.1",
+  "contentVersion": "2026-12-06.2",
   "categories": [
     {
       "id": "abc",
@@ -14,182 +14,208 @@
           "label": "A",
           "text": "Apple",
           "emoji": "🍎",
-          "say": "A. A is for Apple."
+          "say": "A. A is for Apple.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/apple.webp"
         },
         {
           "id": "b",
           "label": "B",
           "text": "Ball",
           "emoji": "⚽",
-          "say": "B. B is for Ball."
+          "say": "B. B is for Ball.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/ball.webp"
         },
         {
           "id": "c",
           "label": "C",
           "text": "Cat",
           "emoji": "🐱",
-          "say": "C. C is for Cat."
+          "say": "C. C is for Cat.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/cat.webp"
         },
         {
           "id": "d",
           "label": "D",
           "text": "Dog",
           "emoji": "🐶",
-          "say": "D. D is for Dog."
+          "say": "D. D is for Dog.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/dog.webp"
         },
         {
           "id": "e",
           "label": "E",
           "text": "Egg",
           "emoji": "🥚",
-          "say": "E. E is for Egg."
+          "say": "E. E is for Egg.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/egg.webp"
         },
         {
           "id": "f",
           "label": "F",
           "text": "Fish",
           "emoji": "🐟",
-          "say": "F. F is for Fish."
+          "say": "F. F is for Fish.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/fish.webp"
         },
         {
           "id": "g",
           "label": "G",
           "text": "Grapes",
           "emoji": "🍇",
-          "say": "G. G is for Grapes."
+          "say": "G. G is for Grapes.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/grapes.webp"
         },
         {
           "id": "h",
           "label": "H",
           "text": "Hat",
           "emoji": "🎩",
-          "say": "H. H is for Hat."
+          "say": "H. H is for Hat.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/hat.webp"
         },
         {
           "id": "i",
           "label": "I",
           "text": "Ice cream",
           "emoji": "🍦",
-          "say": "I. I is for Ice cream."
+          "say": "I. I is for Ice cream.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/ice-cream-cone.webp"
         },
         {
           "id": "j",
           "label": "J",
           "text": "Juice",
           "emoji": "🧃",
-          "say": "J. J is for Juice."
+          "say": "J. J is for Juice.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/juice.webp"
         },
         {
           "id": "k",
           "label": "K",
           "text": "Kite",
           "emoji": "🪁",
-          "say": "K. K is for Kite."
+          "say": "K. K is for Kite.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/kite.webp"
         },
         {
           "id": "l",
           "label": "L",
           "text": "Lion",
           "emoji": "🦁",
-          "say": "L. L is for Lion."
+          "say": "L. L is for Lion.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/lion.webp"
         },
         {
           "id": "m",
           "label": "M",
           "text": "Moon",
           "emoji": "🌙",
-          "say": "M. M is for Moon."
+          "say": "M. M is for Moon.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/moon.webp"
         },
         {
           "id": "n",
           "label": "N",
           "text": "Nest",
           "emoji": "🪺",
-          "say": "N. N is for Nest."
+          "say": "N. N is for Nest.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/nest.webp"
         },
         {
           "id": "o",
           "label": "O",
           "text": "Orange",
           "emoji": "🍊",
-          "say": "O. O is for Orange."
+          "say": "O. O is for Orange.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/orange.webp"
         },
         {
           "id": "p",
           "label": "P",
           "text": "Pig",
           "emoji": "🐷",
-          "say": "P. P is for Pig."
+          "say": "P. P is for Pig.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/pig.webp"
         },
         {
           "id": "q",
           "label": "Q",
           "text": "Queen",
           "emoji": "👸",
-          "say": "Q. Q is for Queen."
+          "say": "Q. Q is for Queen.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/queen.webp"
         },
         {
           "id": "r",
           "label": "R",
           "text": "Rainbow",
           "emoji": "🌈",
-          "say": "R. R is for Rainbow."
+          "say": "R. R is for Rainbow.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/rainbow.webp"
         },
         {
           "id": "s",
           "label": "S",
           "text": "Sun",
           "emoji": "☀️",
-          "say": "S. S is for Sun."
+          "say": "S. S is for Sun.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/sun.webp"
         },
         {
           "id": "t",
           "label": "T",
           "text": "Tree",
           "emoji": "🌳",
-          "say": "T. T is for Tree."
+          "say": "T. T is for Tree.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/tree.webp"
         },
         {
           "id": "u",
           "label": "U",
           "text": "Umbrella",
           "emoji": "☂️",
-          "say": "U. U is for Umbrella."
+          "say": "U. U is for Umbrella.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/umbrella.webp"
         },
         {
           "id": "v",
           "label": "V",
           "text": "Violin",
           "emoji": "🎻",
-          "say": "V. V is for Violin."
+          "say": "V. V is for Violin.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/violin.webp"
         },
         {
           "id": "w",
           "label": "W",
           "text": "Whale",
           "emoji": "🐳",
-          "say": "W. W is for Whale."
+          "say": "W. W is for Whale.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/whale.webp"
         },
         {
           "id": "x",
           "label": "X",
           "text": "X-ray",
           "emoji": "🩻",
-          "say": "X. X is for X-ray."
+          "say": "X. X is for X-ray.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/x-ray.webp"
         },
         {
           "id": "y",
           "label": "Y",
           "text": "Yo-yo",
           "emoji": "🪀",
-          "say": "Y. Y is for Yo-yo."
+          "say": "Y. Y is for Yo-yo.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/yo-yo.webp"
         },
         {
           "id": "z",
           "label": "Z",
           "text": "Zebra",
           "emoji": "🦓",
-          "say": "Z. Z is for Zebra."
+          "say": "Z. Z is for Zebra.",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/abc/zebra.webp"
         }
       ]
     },
@@ -271,52 +297,62 @@
         {
           "id": "red",
           "text": "Red",
-          "emoji": "🔴"
+          "emoji": "🔴",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/red.webp"
         },
         {
           "id": "orange",
           "text": "Orange",
-          "emoji": "🟠"
+          "emoji": "🟠",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/orange.webp"
         },
         {
           "id": "yellow",
           "text": "Yellow",
-          "emoji": "🟡"
+          "emoji": "🟡",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/yellow.webp"
         },
         {
           "id": "green",
           "text": "Green",
-          "emoji": "🟢"
+          "emoji": "🟢",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/green.webp"
         },
         {
           "id": "blue",
           "text": "Blue",
-          "emoji": "🔵"
+          "emoji": "🔵",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/blue.webp"
         },
         {
           "id": "purple",
           "text": "Purple",
-          "emoji": "🟣"
+          "emoji": "🟣",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/purple.webp"
         },
         {
           "id": "pink",
           "text": "Pink",
-          "emoji": "🩷"
+          "emoji": "🩷",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/pink.webp"
         },
         {
           "id": "brown",
           "text": "Brown",
-          "emoji": "🟤"
+          "emoji": "🟤",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/brown.webp"
         },
         {
           "id": "black",
           "text": "Black",
-          "emoji": "⚫"
+          "emoji": "⚫",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/black.webp"
         },
         {
           "id": "white",
           "text": "White",
-          "emoji": "⚪"
+          "emoji": "⚪",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/colors/white.webp"
         }
       ]
     },
@@ -408,52 +444,62 @@
         {
           "id": "apple",
           "text": "Apple",
-          "emoji": "🍎"
+          "emoji": "🍎",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/apple.webp"
         },
         {
           "id": "banana",
           "text": "Banana",
-          "emoji": "🍌"
+          "emoji": "🍌",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/banana.webp"
         },
         {
           "id": "strawberry",
           "text": "Strawberry",
-          "emoji": "🍓"
+          "emoji": "🍓",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/strawberry.webp"
         },
         {
           "id": "grapes",
           "text": "Grapes",
-          "emoji": "🍇"
+          "emoji": "🍇",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/grapes.webp"
         },
         {
           "id": "orange",
           "text": "Orange",
-          "emoji": "🍊"
+          "emoji": "🍊",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/orange.webp"
         },
         {
           "id": "watermelon",
           "text": "Watermelon",
-          "emoji": "🍉"
+          "emoji": "🍉",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/watermelon.webp"
         },
         {
           "id": "pear",
           "text": "Pear",
-          "emoji": "🍐"
+          "emoji": "🍐",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/pear.webp"
         },
         {
           "id": "cherry",
           "text": "Cherry",
-          "emoji": "🍒"
+          "emoji": "🍒",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/cherry.webp"
         },
         {
           "id": "lemon",
           "text": "Lemon",
-          "emoji": "🍋"
+          "emoji": "🍋",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/lemon.webp"
         },
         {
           "id": "pineapple",
           "text": "Pineapple",
-          "emoji": "🍍"
+          "emoji": "🍍",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/pineapple.webp"
         }
       ]
     },
@@ -466,87 +512,104 @@
         {
           "id": "toast",
           "text": "Toast",
-          "emoji": "🍞"
+          "emoji": "🍞",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/toast.webp"
         },
         {
           "id": "cereal",
           "text": "Cereal",
-          "emoji": "🥣"
+          "emoji": "🥣",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/cereal.webp"
         },
         {
           "id": "watermelon",
           "text": "Watermelon",
-          "emoji": "🍉"
+          "emoji": "🍉",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/fruits/watermelon.webp"
         },
         {
           "id": "strawberries",
           "text": "Strawberries",
-          "emoji": "🍓"
+          "emoji": "🍓",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/strawberries.webp"
         },
         {
           "id": "blueberries",
           "text": "Blueberries",
-          "emoji": "🫐"
+          "emoji": "🫐",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/blueberries.webp"
         },
         {
           "id": "tomatoes",
           "text": "Tomatoes",
-          "emoji": "🍅"
+          "emoji": "🍅",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/tomatoes.webp"
         },
         {
           "id": "bananas",
           "text": "Bananas",
-          "emoji": "🍌"
+          "emoji": "🍌",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/bananas.webp"
         },
         {
           "id": "cheese",
           "text": "Cheese",
-          "emoji": "🧀"
+          "emoji": "🧀",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/cheese.webp"
         },
         {
           "id": "pasta",
           "text": "Pasta",
-          "emoji": "🍝"
+          "emoji": "🍝",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/pasta.webp"
         },
         {
           "id": "ice cream",
           "text": "Ice cream",
-          "emoji": "🍨"
+          "emoji": "🍨",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/ice-cream.webp"
         },
         {
           "id": "yoghurt",
           "text": "Yoghurt",
-          "emoji": "🥛"
+          "emoji": "🥛",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/yoghurt.webp"
         },
         {
           "id": "cream",
           "text": "Cream",
-          "emoji": "🍦"
+          "emoji": "🍦",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/cream.webp"
         },
         {
           "id": "honey",
           "text": "Honey",
-          "emoji": "🍯"
+          "emoji": "🍯",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/honey.webp"
         },
         {
           "id": "jelly",
           "text": "Jelly",
-          "emoji": "🍮"
+          "emoji": "🍮",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/jelly.webp"
         },
         {
           "id": "jam",
           "text": "Jam",
-          "emoji": "🫙"
+          "emoji": "🫙",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/jam.webp"
         },
         {
           "id": "sandwich",
           "text": "Sandwich",
-          "emoji": "🥪"
+          "emoji": "🥪",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/sandwich.webp"
         },
         {
           "id": "pizza",
           "text": "Pizza",
-          "emoji": "🍕"
+          "emoji": "🍕",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/food/pizza.webp"
         }
       ]
     },
@@ -559,42 +622,50 @@
         {
           "id": "eyes",
           "text": "Eyes",
-          "emoji": "👀"
+          "emoji": "👀",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/eyes.webp"
         },
         {
           "id": "ear",
           "text": "Ear",
-          "emoji": "👂"
+          "emoji": "👂",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/ear.webp"
         },
         {
           "id": "nose",
           "text": "Nose",
-          "emoji": "👃"
+          "emoji": "👃",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/nose.webp"
         },
         {
           "id": "mouth",
           "text": "Mouth",
-          "emoji": "👄"
+          "emoji": "👄",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/mouth.webp"
         },
         {
           "id": "hand",
           "text": "Hand",
-          "emoji": "✋"
+          "emoji": "✋",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/hand.webp"
         },
         {
           "id": "foot",
           "text": "Foot",
-          "emoji": "🦶"
+          "emoji": "🦶",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/foot.webp"
         },
         {
           "id": "tooth",
           "text": "Tooth",
-          "emoji": "🦷"
+          "emoji": "🦷",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/tooth.webp"
         },
         {
           "id": "arm",
           "text": "Arm",
-          "emoji": "💪"
+          "emoji": "💪",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/body/arm.webp"
         }
       ]
     },
@@ -607,37 +678,44 @@
         {
           "id": "mother",
           "text": "Mother",
-          "emoji": "👩"
+          "emoji": "👩",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/mother.webp"
         },
         {
           "id": "father",
           "text": "Father",
-          "emoji": "👨"
+          "emoji": "👨",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/father.webp"
         },
         {
           "id": "sister",
           "text": "Sister",
-          "emoji": "👧"
+          "emoji": "👧",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/sister.webp"
         },
         {
           "id": "brother",
           "text": "Brother",
-          "emoji": "👦"
+          "emoji": "👦",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/brother.webp"
         },
         {
           "id": "grandma",
           "text": "Grandma",
-          "emoji": "👵"
+          "emoji": "👵",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/grandma.webp"
         },
         {
           "id": "grandpa",
           "text": "Grandpa",
-          "emoji": "👴"
+          "emoji": "👴",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/grandpa.webp"
         },
         {
           "id": "baby",
           "text": "Baby",
-          "emoji": "👶"
+          "emoji": "👶",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/family/baby.webp"
         }
       ]
     }

@@ -42,8 +42,23 @@ node scripts/validate.mjs
 - Every topic needs at least **2 words** (4+ is best, the game shows 4 pictures).
 - Word `id`s must be unique within their topic.
 - Optional word fields: `label` (big text above the picture, like a letter), `say` (what is spoken, if different
-  from `text`), `count` (repeat the picture, for counting), `imageUrl` (an `https://` photo you have the rights to;
+  from `text`), `count` (repeat the picture, for counting), `imageUrl` (an `https://` picture, normally one of ours from `images/`;
   the emoji is used if it can't load).
 - `"noArticle": true` on a topic makes the game say "Find red" instead of "Find the red".
 - If a published file is ever invalid, the app ignores it and keeps the last good content.
 - `schemaVersion` only changes together with an app update.
+
+## Illustrations
+
+Every picture is drawn in code, so they all share one style (flat colours, thick dark outline, big friendly
+eyes, transparent background):
+
+- `art/lib.mjs` — shared helpers (eyes, cheeks, outlines, leaves...).
+- `art/<topic>/make.mjs` — the drawings for one topic. Run `node art/<topic>/make.mjs` to (re)write its SVGs.
+- `scripts/build-images.sh` — turns every `art/<topic>/*.svg` into a 512×512 WebP in `images/<topic>/`
+  (needs `brew install librsvg webp`).
+
+Then point a word at it:
+`"imageUrl": "https://oaattia.github.io/little-words-content/images/<topic>/<name>.webp"`.
+Pictures can be shared between topics (ABC uses the cat from Animals). The validator fails if a linked
+picture is missing from `images/`.
