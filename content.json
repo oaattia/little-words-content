@@ -1,7 +1,7 @@
 {
   "$schema": "./content.schema.json",
   "schemaVersion": 1,
-  "contentVersion": "2026-12-05.1",
+  "contentVersion": "2026-12-06.1",
   "categories": [
     {
       "id": "abc",
@@ -202,52 +202,62 @@
         {
           "id": "cat",
           "text": "Cat",
-          "emoji": "🐱"
+          "emoji": "🐱",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/cat.webp"
         },
         {
           "id": "dog",
           "text": "Dog",
-          "emoji": "🐶"
+          "emoji": "🐶",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/dog.webp"
         },
         {
           "id": "cow",
           "text": "Cow",
-          "emoji": "🐮"
+          "emoji": "🐮",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/cow.webp"
         },
         {
           "id": "duck",
           "text": "Duck",
-          "emoji": "🦆"
+          "emoji": "🦆",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/duck.webp"
         },
         {
           "id": "horse",
           "text": "Horse",
-          "emoji": "🐴"
+          "emoji": "🐴",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/horse.webp"
         },
         {
           "id": "elephant",
           "text": "Elephant",
-          "emoji": "🐘"
+          "emoji": "🐘",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/elephant.webp"
         },
         {
           "id": "monkey",
           "text": "Monkey",
-          "emoji": "🐵"
+          "emoji": "🐵",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/monkey.webp"
         },
         {
           "id": "rabbit",
           "text": "Rabbit",
-          "emoji": "🐰"
+          "emoji": "🐰",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/rabbit.webp"
         },
         {
           "id": "frog",
           "text": "Frog",
-          "emoji": "🐸"
+          "emoji": "🐸",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/frog.webp"
         },
         {
           "id": "bird",
           "text": "Bird",
-          "emoji": "🐦"
+          "emoji": "🐦",
+          "imageUrl": "https://oaattia.github.io/little-words-content/images/animals/bird.webp"
         }
       ]
     },

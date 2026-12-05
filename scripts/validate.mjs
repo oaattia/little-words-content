@@ -1,7 +1,10 @@
 // Checks content.json before it is published. Run: node scripts/validate.mjs
 // Mirrors the rules in content.schema.json, plus checks a schema can't express
 // (unique ids). The app runs the same checks and ignores content that fails them.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+
+// Where GitHub Pages serves this repo.
+const SITE = 'https://oaattia.github.io/little-words-content/';
 
 const errors = [];
 const fail = (where, message) => errors.push(`${where}: ${message}`);
@@ -50,6 +53,11 @@ if (!Array.isArray(content.categories) || content.categories.length === 0) {
       for (const key of ['label', 'say']) if (w?.[key] !== undefined && !isText(w[key])) fail(wWhere, `${key} must be non-empty text`);
       if (w?.count !== undefined && !(Number.isInteger(w.count) && w.count >= 1 && w.count <= 20)) fail(wWhere, 'count must be a whole number 1–20');
       if (w?.imageUrl !== undefined && !/^https:\/\//.test(w.imageUrl)) fail(wWhere, 'imageUrl must start with https://');
+      // Pictures hosted on this site must actually exist in the repo (catches typos in file names).
+      if (typeof w?.imageUrl === 'string' && w.imageUrl.startsWith(SITE)) {
+        const file = w.imageUrl.slice(SITE.length);
+        if (!existsSync(new URL(`../${file}`, import.meta.url))) fail(wWhere, `imageUrl points to "${file}", which is not in the repo`);
+      }
     });
   });
 }
