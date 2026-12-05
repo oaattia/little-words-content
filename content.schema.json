@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Little Words content",
+  "description": "Categories and words shown in the Little Words app. Edit content.json; the app downloads it on launch.",
+  "type": "object",
+  "required": ["schemaVersion", "contentVersion", "categories"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": {
+      "const": 1,
+      "description": "Format version. Only change this together with an app update."
+    },
+    "contentVersion": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Bump on every edit (e.g. 2026-12-06.1) so apps know there is new content."
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/category" }
+    }
+  },
+  "$defs": {
+    "category": {
+      "type": "object",
+      "required": ["id", "title", "emoji", "color", "words"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Permanent id (lowercase, digits, dashes). Stars are saved against it, so never rename it."
+        },
+        "title": { "type": "string", "minLength": 1, "description": "Shown on the home screen tile." },
+        "emoji": { "type": "string", "minLength": 1, "description": "Tile picture." },
+        "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$", "description": "Tile and card colour, e.g. #FFD166." },
+        "noArticle": {
+          "type": "boolean",
+          "description": "Say \"Find red\" instead of \"Find the red\" (colours, numbers)."
+        },
+        "words": {
+          "type": "array",
+          "minItems": 2,
+          "description": "At least 2 words (the game needs something to choose between); 4 or more is best.",
+          "items": { "$ref": "#/$defs/word" }
+        }
+      }
+    },
+    "word": {
+      "type": "object",
+      "required": ["id", "text", "emoji"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "description": "Unique within its category." },
+        "text": { "type": "string", "minLength": 1, "description": "The English word on the card." },
+        "emoji": { "type": "string", "minLength": 1, "description": "Picture (also the fallback if a photo cannot load)." },
+        "label": { "type": "string", "minLength": 1, "description": "Optional big label above the picture, e.g. the letter \"A\"." },
+        "say": { "type": "string", "minLength": 1, "description": "What the app says out loud. Defaults to text." },
+        "count": { "type": "integer", "minimum": 1, "maximum": 20, "description": "Show the picture this many times (counting)." },
+        "imageUrl": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "Optional photo (https). Shown instead of the emoji. Use images you have the rights to."
+        }
+      }
+    }
+  }
+}
